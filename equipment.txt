@@ -2,3 +2,5 @@
 - boots
 - helmet
 - goggles
+- gloves
+- warm socks
